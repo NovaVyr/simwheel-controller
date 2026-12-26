@@ -1,0 +1,19 @@
+# Android
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
+.idea/
+*.iml
+
+# Server
+server/**/bin/
+server/**/obj/
+.vs/
+__pycache__/
+
+# Kunci penandatanganan dan rahasia
+*.jks
+*.keystore
+keystore.properties
+.env

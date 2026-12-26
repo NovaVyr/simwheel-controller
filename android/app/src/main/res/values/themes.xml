@@ -1,0 +1,6 @@
+<resources>
+    <!-- Latar window = hitam agar tidak ada kilatan putih saat aplikasi dibuka -->
+    <style name="Theme.SimWheelController" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF000000</item>
+    </style>
+</resources>
