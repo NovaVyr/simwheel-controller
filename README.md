@@ -110,8 +110,6 @@ The server only accepts devices on your local network that paired with the PIN. 
 
 This is an early version. The server is tested with a simulated phone, and the app passes its unit tests. The latest app design has not been checked on a real phone yet.
 
-More detail, in Indonesian: [architecture](docs/ARCHITECTURE.md), [UI](docs/UI.md), [changelog](docs/CHANGELOG.md).
-
 ## License
 
 MIT License. See [LICENSE](LICENSE).

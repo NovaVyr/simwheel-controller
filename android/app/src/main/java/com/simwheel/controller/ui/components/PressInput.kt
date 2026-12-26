@@ -8,7 +8,7 @@ import androidx.compose.ui.input.pointer.PointerId
 import androidx.compose.ui.input.pointer.pointerInput
 
 /**
- * Deteksi tekan multi-touch untuk SATU kontrol, dengan PointerId independen (aturan AGENTS.md no. 4):
+ * Deteksi tekan multi-touch untuk SATU kontrol, dengan PointerId independen:
  * satu jari "dimiliki" kontrol ini dari awal sampai angkat, jari lain di kontrol lain tidak saling ganggu,
  * sehingga tombol bisa ditahan sambil menarik pedal (trail braking, shift sambil gas).
  *
